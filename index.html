@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caspis Innovations Limited</title>
+<meta name="claude:search" content="Company website for a Zambian engineering, environmental and carbon services firm. Visitors read about its civil, electrical, renewable energy and environmental work, a dedicated carbon and GIS services division, registrations, project photos and a contact form that drafts an email. Clean corporate site in white, green and orange with bold condensed headings and sticky navigation.">
+<meta name="description" content="Caspis Innovations Limited: engineering, environmental compliance and carbon project development in Zambia. Carbon financial modelling, GIS and remote sensing, PDD and monitoring reports, EIA, EPB and SEA.">
+<link rel="icon" href="img/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  professional company site: confident, plain, trustworthy
+   IDEA   the Caspis company profile brought to life: logo colours, real site photos, a field map for the carbon desk
+   PICTURE hero photo of the team on site; carbon section draws a land-cover map with sample plots and a satellite pass
+   COLOUR the company profile: white pages, Caspis green #04A549 and orange #F69E1E, cover yellow #F5DC55, heading blue #5566B3
+   TYPE   Outfit (close to the wordmark) for headings, Inter for text
+   LAYOUT sticky nav; hero = text on green + photo; green/orange split bars as in the profile; carbon on deep green; contact on orange */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1311);--soft:light-dark(#f4f7f4,#18201b);--ink:light-dark(#0f0e17,#eef2ef);--mute:light-dark(#55585c,#a9b3ad);
+--line:light-dark(#dfe5e1,#2a3a31);--slate:#5566B3;--slate2:#066b31;--blue:#5566B3;--yellow:#F5DC55;--green:#04A549;--green-d:light-dark(#037a36,#3cc46b);--orange:#F69E1E;--red:#EE3024;--card:light-dark(#ffffff,#151c18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--green-d)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0 0 .5em;text-wrap:balance}
+h1{font:400 clamp(40px,6vw,68px)/1.02 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:0}
+h2{font:400 clamp(32px,4.4vw,50px)/1.04 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+h2 .b{color:var(--blue)}.carbon h2 .b,.dark h2 .b{color:inherit}
+h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.dark{background:var(--orange);color:#17120a}.dark .lead,.dark .mute{color:#2b1f0c}.dark a{color:#0f0e17;font-weight:600}
+.soft{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.pri{background:var(--orange);color:#1b2a2d}.btn.pri:hover{background:#ffb347}
+.btn.sec{border-color:currentColor;color:inherit;background:transparent}.btn.sec:hover{background:rgba(255,255,255,.1)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand img{height:38px;width:auto}
+.brand .w{display:none}
+:root[data-theme=dark] .brand .d{display:none}:root[data-theme=dark] .brand .w{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .d{display:none}:root:not([data-theme=light]) .brand .w{display:block}}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:8px}
+.links a:hover{background:var(--soft)}
+.links a.cta{background:var(--green);color:#fff}.links a.cta:hover{background:#12903f}
+.menu{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px;font:600 15px Inter,sans-serif}
+@media(max-width:980px){.menu{display:block}.links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;padding:8px max(5vw,16px) 16px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:var(--green);color:#fff}
+.hero .txt{padding:clamp(40px,6vw,88px) clamp(16px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.hero .full{font-size:17px;color:#e6f7ec;margin-bottom:.8em}
+.hero p.lead{color:#f2fbf5}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero .pic{position:relative;min-height:420px}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .stripe{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;height:10px}.stripe i:first-child{background:var(--green)}.stripe i:last-child{background:var(--orange)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.35);font-size:15px;color:#f2fbf5}
+.hero .facts b{color:var(--yellow)}
+.facts b{display:block;font:600 22px Outfit,sans-serif}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pic{min-height:280px;order:-1}}
+/* chooser */
+.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.choose a{display:block;padding:26px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
+.choose a:hover{transform:translateY(-3px);border-color:var(--green)}
+.choose .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;color:#fff}
+.choose span.go{font-weight:600;color:var(--green-d)}
+@media(max-width:760px){.choose{grid-template-columns:1fr}}
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.values div{padding:18px;border-radius:12px;background:var(--soft)}
+.values b{font:600 18px Outfit,sans-serif;display:block;margin-bottom:4px}
+.values p{font-size:15px;color:var(--mute);margin:0}
+@media(max-width:600px){.values{grid-template-columns:1fr}}
+.quote{font:500 clamp(20px,2.4vw,26px)/1.3 Outfit,sans-serif;padding:24px 26px;border-radius:14px;background:var(--yellow);color:#0f0e17;margin:0 0 18px}
+.quote small{display:block;font:400 14px Inter,sans-serif;color:#3a3420;margin-top:10px}
+.photo{border-radius:14px;overflow:hidden;aspect-ratio:16/10}.photo img{width:100%;height:100%;object-fit:cover}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:980px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid3{grid-template-columns:1fr}}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.svc ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.svc li{margin:3px 0}
+.svc .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--green) 14%,transparent);color:var(--green-d);margin-bottom:10px}
+.svc .tag.o{background:color-mix(in srgb,var(--orange) 20%,transparent);color:light-dark(#9a5a00,#ffc067)}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding:8px 14px 8px 10px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:4px;background:var(--green);color:#fff;font-size:12px;margin-right:8px}
+/* carbon */
+.carbon{background:var(--slate2);color:#eef4f3}
+.carbon .lead,.carbon .mute{color:#e3f5ea}
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;margin-bottom:40px}
+@media(max-width:900px){.chead{grid-template-columns:1fr}}
+.map{border-radius:16px;overflow:hidden;background:#0b3d20;aspect-ratio:16/11;position:relative}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#e3f5ea;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;outline:1px solid rgba(255,255,255,.6);margin-right:6px;vertical-align:-1px}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cgrid{grid-template-columns:1fr}}
+.cs{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:22px}
+.cs h3{color:#fff;display:flex;gap:10px;align-items:center}
+.cs h3 svg{flex:none}
+.cs p{font-size:15px;color:#e3f5ea;margin:0}
+.cs.k{border-color:var(--yellow);background:rgba(245,220,85,.1)}
+.cycle{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;margin:44px 0 0;padding:0;list-style:none}
+.cycle li{position:relative;padding:44px 8px 0;font-size:14px;color:#e3f5ea;text-align:center}
+.cycle li b{display:block;color:#fff;font:600 15px Outfit,sans-serif;margin-bottom:2px}
+.cycle li::before{content:"";position:absolute;top:14px;left:0;right:0;height:3px;background:rgba(255,255,255,.18)}
+.cycle li::after{content:"";position:absolute;top:6px;left:50%;width:19px;height:19px;margin-left:-9px;border-radius:50%;background:var(--yellow);border:4px solid var(--slate2)}
+.cycle li:nth-child(n+5)::after{background:var(--orange)}
+@media(max-width:860px){.cycle{grid-template-columns:1fr}.cycle li{text-align:left;padding:0 0 18px 40px}.cycle li::before{top:0;bottom:0;left:12px;right:auto;width:3px;height:auto}.cycle li::after{left:4px;margin:0;top:2px}}
+.std{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.std span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25);color:#e8efee}
+.env{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;padding-top:36px;border-top:1px solid rgba(255,255,255,.15)}
+@media(max-width:860px){.env{grid-template-columns:1fr}}
+/* expert */
+.expert{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.expert{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.who{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.who img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:4px solid var(--green)}
+.who h3{margin:0;font-size:24px}.who p{margin:0;color:var(--mute);font-size:15px}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:15px;margin:0}
+.kv dt{color:var(--mute)}.kv dd{margin:0;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 22px}
+.tl li::before{content:"";position:absolute;left:-9px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--green);border:3px solid var(--bg)}
+.tl .when{font-size:14px;color:var(--mute);white-space:nowrap}
+.tl h3{margin:2px 0 4px;font-size:18px}
+.tl p{margin:0;font-size:15px;color:var(--mute)}
+/* team */
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px;margin-top:24px}
+.team div{display:flex;gap:12px;align-items:center;padding:14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.team img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--green)}
+.team i{flex:none;width:72px;height:72px;font-size:20px!important;border-radius:50%;display:grid;place-items:center;font:600 15px Outfit,sans-serif;font-style:normal;color:#fff;background:var(--slate)}
+.team b{display:block;font-size:15px}.team small{color:var(--mute);font-size:13px;line-height:1.35;display:block}
+/* compliance */
+.reg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:24px}
+.reg div{display:flex;gap:14px;padding:18px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.reg svg{flex:none;color:var(--green-d)}
+.reg b{display:block;font:600 16px Outfit,sans-serif}.reg span{font-size:14px;color:var(--mute)}
+/* gallery */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(78%,400px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{padding:12px 14px;font-size:14px;color:var(--mute)}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:-6px;margin-bottom:14px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.office{margin-bottom:18px}.office b{display:block;font:600 17px Outfit,sans-serif;color:#0f0e17}
+form .btn.pri{background:var(--green);color:#fff}form .btn.pri:hover{background:#038a3d}
+form.card{background:#fff;color:#1b2a2d;border:0}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:600px){.f2{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid #c9d5d3;border-radius:10px;background:#fff;color:#1b2a2d;min-height:46px}
+textarea{min-height:130px;resize:vertical}
+.err{color:#b3261e;font-size:14px;min-height:1.2em;margin:0 0 8px}
+.ok{display:none;background:#e7f7ed;border:1px solid #9fdcb4;color:#0d5c2b;border-radius:10px;padding:12px 14px;font-size:15px;margin-top:12px}
+.ok.show{display:block}
+.fbtns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.fbtns .btn.sec{color:#0f0e17}
+footer{background:#0f0e17;color:#cfd3cf;font-size:14px;border-top:10px solid;border-image:linear-gradient(90deg,var(--green) 50%,var(--orange) 50%) 1}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer img{height:34px;width:auto}
+footer a{color:#e8efee;text-decoration:none}
+.foot-links{display:flex;flex-wrap:wrap;gap:4px 18px}
+</style>
+</head>
+<body>
+<header>
+ <nav class="nav" aria-label="Main">
+  <a class="brand" href="#top" aria-label="Caspis Innovations home"><img class="d" src="img/logo.png" alt="Caspis"><img class="w" src="img/logo-white.png" alt="Caspis"></a>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+  <div class="links" id="links">
+   <a href="#about">About</a><a href="#services">Engineering</a><a href="#carbon">Carbon &amp; GIS</a><a href="#compliance">Registrations</a><a href="#projects">Projects</a><a class="cta" href="#contact">Contact us</a>
+  </div>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="txt">
+  <p class="full">Caspis Innovations Limited · Lusaka, Katete and Kitwe, Zambia</p>
+  <h1>Engineering, environmental and carbon solutions for Zambia</h1>
+  <p class="lead">We design and build civil, electrical and renewable energy works, deliver environmental assessments, and develop high-integrity carbon projects from first idea to verified credits.</p>
+  <div class="acts"><a class="btn pri" href="#carbon">Explore carbon services</a><a class="btn sec" href="#contact">Talk to us</a></div>
+  <div class="facts">
+   <div><b>Registered</b>engineering organisation</div>
+   <div><b>NCC Grade 6</b>civil and electrical</div>
+   <div><b>VCS · Gold Standard</b>carbon project experience</div>
+  </div>
+ </div>
+ <div class="pic"><img src="img/team.jpg" alt="Caspis engineers and environmental team on a project site"></div>
+ <div class="stripe" aria-hidden="true"><i></i><i></i></div>
+</section>
+
+<section class="band soft">
+ <div class="wrap">
+  <h2><span class="b">What</span> do you need?</h2>
+  <p class="lead">Start with the area that fits your project. Every page leads to the same team and one contact form.</p>
+  <div class="choose">
+   <a href="#carbon"><div class="ic" style="background:var(--green)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 22V12M12 12C12 7 8 4 3 4c0 5 3 8 9 8zM12 14c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg></div><h3>Carbon projects &amp; GIS</h3><p>Feasibility, financial models, PDDs, monitoring reports, remote sensing and Zambia carbon compliance.</p><span class="go">Carbon &amp; GIS services →</span></a>
+   <a href="#env"><div class="ic" style="background:var(--orange)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"/></svg></div><h3>Environmental compliance</h3><p>Environmental Project Briefs, EIAs, SEAs, audits, management plans and monitoring.</p><span class="go">Environmental services →</span></a>
+   <a href="#services"><div class="ic" style="background:var(--slate)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-5h6v5M12 4v3"/></svg></div><h3>Engineering &amp; construction</h3><p>Design-build civil and structural works, electrical and solar systems, surveying and project management.</p><span class="go">Engineering services →</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap two">
+  <div>
+   <h2>Community and Sustainability Partners in Innovation and Science</h2>
+   <p>Caspis Innovations Limited is a Zambian registered, citizen-owned company with a versatile team drawn from civil, electrical and environmental engineering, project management, surveying, environmental science and renewable energy.</p>
+   <p>Our journey began in Kalingalinga, Lusaka, where our founder, then a University of Zambia student, led voluntary drainage improvement work to reduce seasonal flooding. That effort became the Community and Students Partnership to Improve Sanitation, and later grew into Caspis: a company that delivers professional engineering while building skills in the communities where it works.</p>
+   <p><b>Our mission</b> is to deliver professional services powered by innovation, integrity and engineering excellence, to exceed client expectations and to foster sustainable national development.</p>
+   <div class="values">
+    <div><b>Innovation</b><p>It defines who we are and what we do.</p></div>
+    <div><b>Integrity</b><p>Honesty and compliance, with zero tolerance for breaches.</p></div>
+    <div><b>Boldness</b><p>We see opportunity in challenges and face them with focus.</p></div>
+   </div>
+  </div>
+  <div>
+   <p class="quote">“Every project must deliver three outputs: a quality engineering product, a trained person, and a strengthened community.”<small>The Caspis operating philosophy</small></p>
+   <div class="photo"><img src="img/survey.jpg" alt="Caspis survey team setting out a site with GNSS equipment"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band soft" id="services">
+ <div class="wrap">
+  <h2><span class="b">Our</span> engineering services</h2>
+  <p class="lead">From concept and design through to construction, testing and handover, we offer design-build services tailored to each project.</p>
+  <div class="grid3">
+   <div class="svc"><span class="tag">Design-build</span><h3>Civil and structural engineering</h3><ul><li>Roads and drainage design</li><li>Foundations and ground beams</li><li>Concrete structural design for buildings</li><li>Steel structures: towers, shelters, trusses, PV frames</li><li>Site preparation, earthworks and landscaping</li><li>Telecom civil works: mast bases, equipment rooms</li><li>Waterproofing and water and sanitation works</li></ul></div>
+   <div class="svc"><span class="tag">Power</span><h3>Electrical and renewable energy</h3><ul><li>Power systems installation and commissioning</li><li>LV/MV reticulation and grid extension</li><li>Building wiring, lighting and distribution boards</li><li>Telecom DC power, UPS, generators and battery banks</li><li>Solar PV design and installation: grid-tied, hybrid, off-grid</li><li>Solar pumping for agriculture and boreholes</li><li>Energy audits and renewable feasibility studies</li></ul></div>
+   <div class="svc"><span class="tag">Geomatics</span><h3>Surveying, GIS and design</h3><ul><li>Land and engineering surveys</li><li>GIS mapping solutions</li><li>3D architectural modelling and visualisation</li><li>Infographics and spatial reporting</li></ul><span class="tag o" style="margin-top:16px">Delivery</span><h3>Project management</h3><ul><li>Planning, control and execution</li><li>Quality assurance and quality control</li><li>Risk management and reporting</li></ul></div>
+   <div class="svc"><span class="tag o">Supply</span><h3>Import, supply, hire and delivery</h3><ul><li>Earth-moving and concrete machinery</li><li>Power tools, hand tools and construction vehicles</li><li>Telecom transmission and ICT equipment</li><li>GPS surveying and surveillance equipment</li><li>Solar panels, lithium-ion batteries, inverters</li><li>Cabinets, mounting structures, cables and earthing</li></ul></div>
+   <div class="svc"><span class="tag o">Growth areas</span><h3>Production and value addition</h3><ul><li>Fabrication: solar frames, tank stands, battery racks, gates</li><li>Agricultural mechanisation, irrigation and farm drainage</li><li>Food processing: milling, oil pressing, drying, packaging</li><li>Local assembly of solar and water pumping kits</li></ul></div>
+   <div class="svc"><span class="tag">People</span><h3>Training and incubation</h3><ul><li>Project-based training on live sites</li><li>70% practice, 20% mentorship, 10% classroom</li><li>Five levels, from entry youths to graduate engineers</li><li>Pathways aligned with NCC, TEVETA and EIZ</li><li>Support for trainees to become subcontractors</li></ul></div>
+  </div>
+  <h3 style="margin-top:36px">How every Caspis project runs</h3>
+  <ol class="steps"><li>Opportunity identification</li><li>Feasibility and site assessment</li><li>Design and technical planning</li><li>Procurement and logistics</li><li>Execution and installation</li><li>QA/QC and testing</li><li>Commissioning and handover</li><li>Post-project review</li></ol>
+ </div>
+</section>
+
+<section class="band carbon" id="carbon">
+ <div class="wrap">
+  <div class="chead">
+   <div>
+    <h2>Carbon project development and GIS</h2>
+    <p class="lead">We take nature-based carbon projects through the full cycle: pre-viability, feasibility, design, monitoring, and support through third-party validation and verification. Our work joins field biomass inventories with satellite remote sensing to produce carbon numbers that stand up to audit.</p>
+    <div class="std"><span>Verra VCS</span><span>CCB Standards</span><span>Gold Standard</span><span>REDD+</span><span>ARR</span><span>Fire management</span><span>Article 6</span></div>
+   </div>
+   <div>
+    <div class="map" role="img" aria-label="Illustrated land cover map of a project area with forest, woodland, cropland and water, sample plots and a satellite scan line"><svg id="mapSvg" viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice"></svg></div>
+    <div class="legend"><span><i style="background:#1f7a45"></i>Forest</span><span><i style="background:#5bb56f"></i>Miombo woodland</span><span><i style="background:#d9b96a"></i>Cropland</span><span><i style="background:#3d8fb5"></i>Water</span><span><i style="background:#F99D1B"></i>Biomass plots</span><span><i style="background:#fff;border:2px dashed #EE3024"></i>Project boundary</span></div>
+   </div>
+  </div>
+  <div class="cgrid" id="cgrid"></div>
+
+  <ol class="cycle">
+   <li><b>Idea</b>Screening and pre-viability</li>
+   <li><b>Feasibility</b>Carbon, finance and safeguards</li>
+   <li><b>Approval</b>MAIN, CFMG and national filings</li>
+   <li><b>Design</b>PDD or MADD</li>
+   <li><b>Validation</b>Audit support with the VVB</li>
+   <li><b>Monitoring</b>MRV and monitoring reports</li>
+   <li><b>Verification</b>Credits issued</li>
+  </ol>
+
+  <div class="env" id="env">
+   <div><h2>Environmental assessment and compliance</h2><p class="mute">Studies prepared for approval by the Zambia Environmental Management Agency and other authorities, backed by our own GIS and field teams.</p></div>
+   <div class="cgrid" id="egrid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band soft">
+ <div class="wrap">
+  <h2><span class="b">Our</span> team</h2>
+  <p class="lead">Engineers, project managers, environmentalists and specialists who are passionate about delivering exceptional results.</p>
+  <div class="team" id="team"></div>
+ </div>
+</section>
+
+<section class="band" id="compliance">
+ <div class="wrap">
+  <h2><span class="b">Registered</span> and compliant</h2>
+  <p class="lead">Caspis holds the registrations needed to tender and work on public and private projects in Zambia. Copies of certificates are available on request.</p>
+  <div class="reg" id="reg"></div>
+ </div>
+</section>
+
+<section class="band soft" id="projects">
+ <div class="wrap">
+  <h2><span class="b">Project</span> gallery</h2>
+  <div class="galnav"><button id="gPrev" aria-label="Previous photo">←</button><button id="gNext" aria-label="Next photo">→</button></div>
+  <div class="gal" id="gal" tabindex="0" aria-label="Project photos">
+   <figure><img src="img/warehouse.jpg" alt="Steel portal frame warehouse with a roller compacting the floor"><figcaption>Warehouse earthworks and steel structure</figcaption></figure>
+   <figure><img src="img/grid.jpg" alt="Electricians installing poles and transformers"><figcaption>Grid extension and installation</figcaption></figure>
+   <figure><img src="img/works.jpg" alt="Collage of concrete and building works"><figcaption>Civil works design and execution</figcaption></figure>
+   <figure><img src="img/survey.jpg" alt="Survey team on site"><figcaption>Site surveying and setting out</figcaption></figure>
+   <figure><img src="img/team.jpg" alt="Caspis team briefing on site"><figcaption>Site briefing with our field team</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="contact">
+ <div class="wrap contact">
+  <div>
+   <h2>Send us a message</h2>
+   <p class="lead">Tell us about your project and we will reply by email. You can also call or visit one of our offices.</p>
+   <div class="office"><b>Lusaka</b>1667 Meanwood Ndeke, Lusaka</div>
+   <div class="office"><b>Katete</b>R252 KDC, Kapachi Road, Riverside (off Mozambique Road), Katete</div>
+   <div class="office"><b>Kitwe</b>144 Geddes Road, Nkana East, Kitwe</div>
+   <div class="office"><b>Phone</b><a href="tel:+260979086416">+260 979 086 416</a> · <a href="tel:+260968545250">+260 968 545 250</a> · <a href="tel:+260979556066">+260 979 556 066</a></div>
+   <div class="office"><b>Email</b><a href="mailto:caspisonline@gmail.com">caspisonline@gmail.com</a><br><a href="mailto:morrischanda86@gmail.com">morrischanda86@gmail.com</a></div>
+  </div>
+  <form class="card" id="cform" novalidate>
+   <div class="f2">
+    <label for="fName">Full name *<input id="fName" name="name" autocomplete="name" required></label>
+    <label for="fEmail">Email *<input id="fEmail" name="email" type="email" autocomplete="email" required></label>
+    <label for="fPhone">Phone<input id="fPhone" name="phone" type="tel" autocomplete="tel"></label>
+    <label for="fOrg">Organisation<input id="fOrg" name="org" autocomplete="organization"></label>
+   </div>
+   <label for="fTopic">I'm interested in<select id="fTopic" name="topic">
+    <option>Carbon project development</option><option>Carbon financial modelling</option><option>GIS, mapping and remote sensing</option><option>PDD or monitoring report writing</option><option>Zambia carbon compliance (MAIN, MADD, CFMG)</option><option>EIA, EPB or SEA</option><option>Civil and structural works</option><option>Electrical and solar systems</option><option>Supply, hire and delivery</option><option>Training and partnerships</option><option>Something else</option>
+   </select></label>
+   <label for="fMsg">Message *<textarea id="fMsg" name="message" required placeholder="Project location, size, timeline and what you need from us"></textarea></label>
+   <p class="err" id="fErr" role="alert"></p>
+   <div class="fbtns"><button class="btn pri" type="submit">Send email</button><button class="btn sec" type="button" id="fCopy">Copy message</button></div>
+   <div class="ok" id="fOk" role="status">Your email app should now open with the message ready. Press Send there to reach us. If nothing opened, use Copy message and paste it into an email to caspisonline@gmail.com or morrischanda86@gmail.com.</div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+ <div class="wrap">
+  <img src="img/logo-white.png" alt="Caspis">
+  <div class="foot-links"><a href="#about">About</a><a href="#services">Engineering</a><a href="#carbon">Carbon &amp; GIS</a><a href="#env">Environmental</a><a href="#contact">Contact</a></div>
+  <div>© 2026 Caspis Innovations Limited · Zambia</div>
+ </div>
+</footer>
+
+<script>
+{
+const ic={
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/>',
+ sat:'<path d="M13 7l4 4M7 13l4 4M9 11l4-4 4 4-4 4zM3 21c0-4 2-6 6-6M5 9 3 7l4-4 2 2M19 15l2 2-4 4-2-2"/>',
+ layers:'<path d="m12 3 9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/>',
+ doc:'<path d="M14 3H6v18h12V7l-4-4zM14 3v4h4M9 13h6M9 17h6"/>',
+ check:'<path d="M4 12l5 5L20 6"/>',
+ flag:'<path d="M5 21V4h11l-2 4 2 4H5"/>',
+ people:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M15 15c3 0 6 1.5 6 4.5"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+ tree:'<path d="M12 22v-6M12 2 5 12h4l-3 4h12l-3-4h4z"/>'};
+const svg=(k,c)=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${c||'#F5DC55'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
+const carbon=[
+ ['chart','Carbon financial modelling','Credit volume forecasts, cash flows, cost of development and monitoring, benefit sharing and investor returns over the crediting period.',1],
+ ['search','Viability and feasibility analysis','Pre-viability screening and full feasibility: land eligibility, carbon potential, additionality, safeguards and financial viability.',1],
+ ['doc','PDD writing','Project Design Documents for VCS, CCB and Gold Standard, with maps, spatial annexes and carbon calculations.',1],
+ ['check','Monitoring reports and MRV','Monitoring plans and reports, data quality control and evidence packages ready for the validation and verification body.',1],
+ ['flag','Zambia carbon compliance','Navigating national carbon market regulations, the Article 6 framework and forest carbon rules: project registration, approvals and reporting.',1],
+ ['doc','MAIN and MADD writing','Mitigation Activity Idea Notes and Mitigation Activity Design Documents for Article 6 and national approval.'],
+ ['people','CFMG formation','Forming and registering Community Forest Management Groups, with participatory mapping, constitutions and forest management plans.'],
+ ['tree','Carbon accounting','Baseline and project emissions, leakage, non-permanence risk (VT0001) and net GHG impact using approved methodologies.'],
+ ['map','GIS mapping','Project boundaries, eligibility maps, stratification, production cartography and interactive WebGIS dashboards.'],
+ ['sat','Remote sensing','Landsat, Sentinel, PALSAR and MODIS analysis in Google Earth Engine for biomass, degradation and deforestation alerts.'],
+ ['layers','Land use and land cover analysis','Supervised classification and multi-year change detection to set baselines and track project performance.'],
+ ['people','Field biomass inventory','Plot design, allometry for miombo woodland, ODK and QField data collection, ground-truthing and team training.'],
+ ['search','Agents and drivers studies','Identifying the causes of deforestation and degradation to shape project activities and leakage management.'],
+ ['check','Validation and verification support','Preparing data rooms, answering auditor findings and supporting site visits through to credit issuance.'],
+ ['people','Training and capacity building','Workshops for project teams, communities and partners on GIS, remote sensing and carbon methods.']];
+document.getElementById('cgrid').innerHTML=carbon.map(c=>`<div class="cs${c[3]?' k':''}"><h3>${svg(c[0],c[3]?'#F5DC55':'#fff')}${c[1]}</h3><p>${c[2]}</p></div>`).join('');
+const env=[
+ ['Environmental Project Briefs (EPB)','For smaller projects needing ZEMA screening and approval.'],
+ ['Environmental Impact Assessments (EIA)','Full ESIA studies with baseline surveys, stakeholder consultation and impact management.'],
+ ['Strategic Environmental Assessments (SEA)','For policies, plans and programmes at district and national level.'],
+ ['Environmental and social management plans','ESMPs, environmental audits, waste management and rehabilitation or closure plans.'],
+ ['Baseline and specialist studies','Water, soil, air and noise baselines, biodiversity assessments and climate risk studies.'],
+ ['Monitoring and compliance reporting','Ongoing environmental monitoring and reporting to regulators and funders.']];
+document.getElementById('egrid').innerHTML=env.map(e=>`<div class="cs"><h3 style="font-size:17px">${e[0]}</h3><p>${e[1]}</p></div>`).join('');
+const team=[['Elias Chabinga','Technical Director and CEO · B.Eng, R.Eng, MEIZ, PMP','elias'],['Shadreck Kabwe Chongo','Operations Director · Electrical and Electronics','shadreck'],['Mazanga Alufeyo','Finance Manager · MSc Actuarial Science','mazanga'],['Esther Nachangwe','EEE Site Supervisor · Electrical Technologist','esther'],['Purity Lungu','HSSE Officer · Environmental Health Technologist','purity'],['Travis Sankowa','Solar Systems Specialist · Electrical Engineer','travis'],['Napa Jehu Mano','HSSE and Logistics Manager · BSc Public Health','napa'],['Gilbert Mateyo','Chief Architect','gilbert'],['Dorothy Chimuli','Human Resource Specialist','dorothy'],['Siyumbwa Siyumbwa','Chief Surveyor','']];
+document.getElementById('team').innerHTML=team.map(t=>`<div>${t[2]?`<img src="img/team/${t[2]}.jpg" alt="${t[0]}" loading="lazy">`:`<i>${t[0].split(' ').map(w=>w[0]).slice(0,2).join('')}</i>`}<span><b>${t[0]}</b><small>${t[1]}</small></span></div>`).join('');
+const shield='<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>';
+const reg=[['PACRA','Incorporated private limited company, annual returns compliant'],['Zambia Revenue Authority','Registered taxpayer with a valid tax clearance certificate'],['Engineering Registration Board','Registered Engineering Organisation, licensed in civil and electrical/electronic engineering'],['National Council for Construction','Grade 6 contractor: general civil works and general electrical and telecommunications'],['ZPPA','Registered supplier on the e-Government procurement platform'],['Workers’ Compensation Fund','Employer compliance certificate'],['ZICTA','Dealer’s certificate for import and distribution of communication equipment'],['Citizen-owned','Zambian citizen-owned company']];
+document.getElementById('reg').innerHTML=reg.map(r=>`<div>${shield}<span><b>${r[0]}</b><span>${r[1]}</span></span></div>`).join('');
+
+/* map illustration */
+const m=document.getElementById('mapSvg');
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+let g='<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v8" stroke="#1a6a3b" stroke-width="3"/></pattern><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#7fe0a2" stop-opacity="0"/><stop offset="1" stop-color="#F5DC55" stop-opacity=".35"/></linearGradient></defs>';
+g+='<rect width="640" height="440" fill="#5bb56f"/>';
+g+='<path d="M0 0h300c-20 60 30 90 10 150-20 70-120 60-170 120C100 320 40 300 0 330z" fill="#1f7a45"/><path d="M0 0h300c-20 60 30 90 10 150-20 70-120 60-170 120C100 320 40 300 0 330z" fill="url(#hatch)" opacity=".35"/>';
+g+='<path d="M640 260c-60 10-90 60-160 50s-110 60-120 130h280z" fill="#d9b96a"/>';
+g+='<path d="M430 0c10 40 70 50 90 90s70 40 120 30V0z" fill="#d9b96a"/>';
+for(let i=0;i<14;i++){const x=380+rnd()*240,y=290+rnd()*130;g+=`<rect x="${x}" y="${y}" width="${20+rnd()*30}" height="${10+rnd()*16}" fill="#c9a554" opacity=".7" transform="rotate(${-20+rnd()*20} ${x} ${y})"/>`}
+g+='<path d="M-10 380C80 360 150 400 230 370s120-110 210-120 140-120 210-140" fill="none" stroke="#3d8fb5" stroke-width="10" stroke-linecap="round"/><ellipse cx="250" cy="372" rx="46" ry="22" fill="#3d8fb5"/>';
+for(let x=0;x<=640;x+=64)g+=`<path d="M${x} 0v440" stroke="#fff" stroke-opacity=".12"/>`;
+for(let y=0;y<=440;y+=55)g+=`<path d="M0 ${y}h640" stroke="#fff" stroke-opacity=".12"/>`;
+g+='<path d="M60 60 340 40 470 150 420 330 170 340 40 220z" fill="none" stroke="#EE3024" stroke-width="3" stroke-dasharray="10 7"/>';
+const plots=[[120,110],[200,90],[290,110],[380,150],[150,200],[250,190],[340,240],[220,280],[110,260],[400,280],[300,310]];
+g+=plots.map(p=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="13" fill="none" stroke="#F99D1B" stroke-width="2.5"/><circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#F99D1B"/></g>`).join('');
+g+='<g id="scanG"><rect x="-120" y="0" width="120" height="440" fill="url(#scan)"/><path d="M0 0v440" stroke="#F5DC55" stroke-width="2"/></g>';
+g+='<g transform="translate(560 60)"><rect x="-14" y="-9" width="28" height="18" rx="3" fill="#e8efee"/><rect x="-44" y="-6" width="26" height="12" fill="#3d8fb5" stroke="#e8efee"/><rect x="18" y="-6" width="26" height="12" fill="#3d8fb5" stroke="#e8efee"/></g>';
+g+='<g transform="translate(590 400)" fill="#fff"><path d="M0-22 7 0H-7z"/><text y="16" text-anchor="middle" font-size="14" font-family="Inter,sans-serif">N</text></g>';
+m.innerHTML=g;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const s=document.getElementById('scanG');let t=0;const step=()=>{t=(t+1.2)%760;s.setAttribute('transform',`translate(${t} 0)`);requestAnimationFrame(step)};requestAnimationFrame(step)}
+
+/* nav */
+const mb=document.getElementById('menuBtn'),ln=document.getElementById('links');
+mb.addEventListener('click',()=>{const o=ln.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+ln.addEventListener('click',e=>{if(e.target.tagName==='A'){ln.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+/* gallery */
+const gal=document.getElementById('gal');
+const move=d=>gal.scrollBy({left:d*(gal.querySelector('figure').offsetWidth+14),behavior:'smooth'});
+document.getElementById('gPrev').onclick=()=>move(-1);document.getElementById('gNext').onclick=()=>move(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)});
+
+/* contact form */
+const TO='caspisonline@gmail.com,morrischanda86@gmail.com';
+const f=document.getElementById('cform'),err=document.getElementById('fErr'),ok=document.getElementById('fOk');
+const v=id=>document.getElementById(id).value.trim();
+const compose=()=>{const n=v('fName'),em=v('fEmail'),msg=v('fMsg');
+ if(!n||!em||!msg){err.textContent='Please fill in your name, email and message.';return null}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){err.textContent='Please check your email address.';return null}
+ err.textContent='';
+ return{subject:`Website enquiry: ${v('fTopic')} – ${n}`,body:`Name: ${n}\nEmail: ${em}\nPhone: ${v('fPhone')||'-'}\nOrganisation: ${v('fOrg')||'-'}\nInterested in: ${v('fTopic')}\n\n${msg}`}};
+f.addEventListener('submit',e=>{e.preventDefault();const c=compose();if(!c)return;
+ location.href=`mailto:${TO}?subject=${encodeURIComponent(c.subject)}&body=${encodeURIComponent(c.body)}`;ok.classList.add('show')});
+document.getElementById('fCopy').addEventListener('click',async()=>{const c=compose();if(!c)return;
+ try{await navigator.clipboard.writeText(`To: ${TO}\nSubject: ${c.subject}\n\n${c.body}`);err.textContent='';ok.textContent='Message copied. Paste it into an email to '+TO+'.';ok.classList.add('show')}catch(x){err.textContent='Copy was blocked by your browser. Please email '+TO+' directly.'}});
+}
+</script>
+</body>
+</html>
